@@ -1,10 +1,10 @@
 {
-    "version": "4.5.0",
+    "version": "4.6.0",
     "description": "Bring macOS 'Quick Look' feature to Windows",
     "homepage": "https://github.com/QL-Win/QuickLook",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/QL-Win/QuickLook/releases/download/4.5.0/QuickLook-4.5.0.7z",
-    "hash": "d1d578deb75b83ea09255b89382b088d35d38125c0c2b309825b1e20ac962b91",
+    "url": "https://github.com/QL-Win/QuickLook/releases/download/4.6.0/QuickLook-4.6.0.7z",
+    "hash": "3730bc47401d4509feba4d973c35473ef14b29c4954470b9123cb277a9fff61f",
     "installer": {
         "script": "& \"$bucketsdir\\jade\\scripts\\persist_dir.ps1\" 'UserData'"
     },
