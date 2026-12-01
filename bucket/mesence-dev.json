@@ -1,5 +1,5 @@
 {
-    "version": "924-20261007-4b8a196",
+    "version": "937-20261130-7756516",
     "description": [
         "Mesen is a multi-system emulator for Windows, Linux, and macOS. It supports NES, SNES, Game Boy (GB/SGB/GBC), Game Boy Advance, PC Engine, SMS/Game Gear, and WonderSwan (WS/WSC)",
         "",
@@ -8,8 +8,8 @@
     "homepage": "https://github.com/nesdev-org/MesenCE",
     "license": "GPL-3.0",
     "notes": "MesenCE requires the DotNet Runtime 6.0: `winget install --id Microsoft.DotNet.Runtime.6`",
-    "url": "https://nightly.link/nesdev-org/MesenCE/suites/101920554666/artifacts/11483144254",
-    "hash": "6296e76cb086c54da97083f17adee2bb33a29695db4ee1135c8ea9c451c753b8",
+    "url": "https://nightly.link/nesdev-org/MesenCE/suites/125516491612/artifacts/15372195877",
+    "hash": "31a0f66587fa8c159a3ae600bcb75b10ed5709788ab34bb76af43a1f445d336a",
     "installer": {
         "script": [
             "& \"$bucketsdir\\jade\\scripts\\persist_dir.ps1\" `",
