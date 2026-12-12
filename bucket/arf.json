@@ -1,20 +1,20 @@
 {
-    "version": "0.7.2",
+    "version": "0.7.3-rc.1",
     "description": "A modern, cross-platform R console",
     "homepage": "https://github.com/eitsupi/arf",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.2/arf-console-x86_64-pc-windows-msvc.zip",
-            "hash": "662c10e25b60b1e4eb426ad5082f3dc809715cd7e59333a50826a2f5c2ee4757"
+            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.3-rc.1/arf-console-x86_64-pc-windows-msvc.zip",
+            "hash": "2f5e17445fcc7c957439579c0d6979691632de0f1d1b6b9b257cad5a0b77b05d"
         },
         "32bit": {
-            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.2/arf-console-x86_64-pc-windows-msvc.zip",
-            "hash": "662c10e25b60b1e4eb426ad5082f3dc809715cd7e59333a50826a2f5c2ee4757"
+            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.3-rc.1/arf-console-x86_64-pc-windows-msvc.zip",
+            "hash": "2f5e17445fcc7c957439579c0d6979691632de0f1d1b6b9b257cad5a0b77b05d"
         },
         "arm64": {
-            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.2/arf-console-aarch64-pc-windows-msvc.zip",
-            "hash": "f064f3b9a5d59418f279b48f5cfdf546ed5669a0c63f76484ff676d80109194e"
+            "url": "https://github.com/eitsupi/arf/releases/download/v0.7.3-rc.1/arf-console-aarch64-pc-windows-msvc.zip",
+            "hash": "53c986a3964f8017a333d7b95a5dff679cea16ceb40c1f26ad1c66b43a4a1f87"
         }
     },
     "bin": "arf.exe",
