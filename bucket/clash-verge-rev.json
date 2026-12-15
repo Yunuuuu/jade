@@ -1,16 +1,16 @@
 {
-    "version": "2.5.10",
+    "version": "2.6.0",
     "description": "Continuation of Clash Verge - A Clash Meta GUI based on Tauri.",
     "homepage": "https://github.com/clash-verge-rev/clash-verge-rev",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.sourceforge.net/projects/clash-verge-rev.mirror/files/v2.5.10/Clash.Verge_2.5.10_x64-setup.exe#/dl.7z",
-            "hash": "sha1:ab6c9c879224ff8fe307b6b7feface28ebdddedd"
+            "url": "https://downloads.sourceforge.net/projects/clash-verge-rev.mirror/files/v2.6.0/Clash.Verge_2.6.0_x64-setup.exe#/dl.7z",
+            "hash": "sha1:3587a286df878ee23e5b1e916838b82b4fcdba1e"
         },
         "arm64": {
-            "url": "https://downloads.sourceforge.net/projects/clash-verge-rev.mirror/files/v2.5.10/Clash.Verge_2.5.10_arm64-setup.exe#/dl.7z",
-            "hash": "sha1:ce231e66bcffa9d5af9e89c90b7c73457c23c6bc"
+            "url": "https://downloads.sourceforge.net/projects/clash-verge-rev.mirror/files/v2.6.0/Clash.Verge_2.6.0_arm64-setup.exe#/dl.7z",
+            "hash": "sha1:a46342c272e743a1ab09a456f37f0bfe951c931d"
         }
     },
     "pre_install": [
