@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.0-298",
+    "version": "2026.12.1-304",
     "description": "An IDE for R with console, syntax-highlighting, editor that supports direct code execution, as well as tools for plotting, history, debugging and workspace management.",
     "homepage": "https://www.rstudio.com/products/rstudio/",
     "license": "AGPL-3.0-only",
@@ -7,8 +7,8 @@
     "depends": "jade/r",
     "architecture": {
         "64bit": {
-            "url": "https://download1.rstudio.org/electron/windows/RStudio-2026.12.0-298.zip",
-            "hash": "008413736d077adf5faff24bbd740f6df132e3f888a28bb9538ef12160ae296f"
+            "url": "https://download1.rstudio.org/electron/windows/RStudio-2026.12.1-304.zip",
+            "hash": "0d28fde9d993f5d410639566853b042833f75f203c9bc548f5d75fb402d11262"
         }
     },
     "bin": [
