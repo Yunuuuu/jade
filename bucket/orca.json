@@ -1,0 +1,50 @@
+{
+    "version": "1.4.327",
+    "description": "IDE for running coding agents in parallel",
+    "homepage": "https://github.com/stablyai/orca",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.327/orca-windows-setup.exe#/dl.7z",
+            "hash": "6a28720fcc6c147d77760b6a1737f7894b121107bdfa073e88977d9d0d021b80",
+            "pre_install": "Expand-7zipArchive \"$dir\\installer\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
+        },
+        "arm64": {
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.327/orca-windows-setup-arm64.exe#/dl.7z",
+            "hash": "776c2c324b84459bc1e7821802e446ffc2bddd740addedc820f67adf7397f44b",
+            "pre_install": "Expand-7zipArchive \"$dir\\installer\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\""
+        }
+    },
+    "extract_to": "installer",
+    "installer": {
+        "script": "Remove-Item -LiteralPath \"$dir\\installer\" -Recurse -Force"
+    },
+    "bin": "resources\\bin\\orca.exe",
+    "shortcuts": [
+        [
+            "Orca.exe",
+            "Orca"
+        ]
+    ],
+    "post_uninstall": [
+        "if ($purge) {",
+        "    & \"$bucketsdir\\jade\\scripts\\purge.ps1\" `",
+        "        (Join-Path $env:APPDATA 'Orca') `",
+        "        (Join-Path $env:LOCALAPPDATA 'orca-updater') `",
+        "        (Join-Path $env:LOCALAPPDATA 'Orca\\daemon-host') `",
+        "        (Join-Path $env:LOCALAPPDATA 'Orca\\daemon-host-profiles')",
+        "    & \"$bucketsdir\\jade\\scripts\\purge_empty_dir.ps1\" (Join-Path $env:LOCALAPPDATA 'Orca')",
+        "}"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/stablyai/orca/releases/download/v$version/orca-windows-setup.exe#/dl.7z"
+            },
+            "arm64": {
+                "url": "https://github.com/stablyai/orca/releases/download/v$version/orca-windows-setup-arm64.exe#/dl.7z"
+            }
+        }
+    }
+}
