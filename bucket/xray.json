@@ -1,16 +1,16 @@
 {
-    "version": "26.12.22",
+    "version": "26.12.31",
     "description": "A platform for building proxies to bypass network restrictions",
     "homepage": "https://github.com/XTLS/Xray-core",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://downloads.sourceforge.net/projects/xray-core.mirror/files/v26.12.22/Xray-windows-64.zip",
-            "hash": "sha1:7febefcfdc850fcd57723b46cde30b08916a6f55"
+            "url": "https://downloads.sourceforge.net/projects/xray-core.mirror/files/v26.12.31/Xray-windows-64.zip",
+            "hash": "sha1:235ec90edaa3fd23ad031ea5a0e184c768ab6ea4"
         },
         "32bit": {
-            "url": "https://downloads.sourceforge.net/projects/xray-core.mirror/files/v26.12.22/Xray-windows-32.zip",
-            "hash": "sha1:7c7b97f34ae506f3ea2a9b787cb552e96c66b0c7"
+            "url": "https://downloads.sourceforge.net/projects/xray-core.mirror/files/v26.12.31/Xray-windows-32.zip",
+            "hash": "sha1:3e853eec90d6cd10784990de0f2390f3a279acaa"
         }
     },
     "installer": {
